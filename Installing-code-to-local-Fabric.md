@@ -1,5 +1,5 @@
 # Introduction
-Code is installed the same way locally as it is on the IBM Platform. That gives the extension an advantage in that there is no need to re-package code for other environments - it all works in the same manner.
+Code is installed the same way locally as it is on the IBM Platform. That gives the extension an advantage in that there is no need to re-package code for other environments - it all installs using the same method and single package file.
 
 There is the facility to perform unit tests on the contract code which does save time ensuring that the code runs correctly before officially installing it on the local fabric.
 
@@ -12,6 +12,9 @@ Initially this will not display anything until the local fabric is started. If t
 
 **Note:**
 _If there is trouble creating the containers i.e. the extension reports a failure to execute a shell command, use a terminal window and navigate to $HOME/.fabric-vscode/runtime and run the generate.sh command. This will usually create the images and run them without issue, provided all of the prerequisites are available, Docker, go, etc._
+
+After starting the local fabric, the following will be presented.
+
 
 
 ### FABRIC GATEWAYS
