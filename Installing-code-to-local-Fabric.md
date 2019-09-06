@@ -22,17 +22,17 @@ There are four elements on display here.
 1. Smart Contracts
 This section displays the list of contracts installed as well as those that have been instantiated. A contract is not ready to be used unless it has been instantiated. Clicking on install will display the contents of $HOME/.fabric-vscode/packages. The contract already in use will not be displayed on the list.
 
-Clicking on Instantiate will display a list of contracts that have yet to be instantiated. A number of questions usually follow, but the one most used in the Verifish examples is the initLedger function. All of the contracts use this function to create a small list of JSON objects and create a new block in the ledger.
+* Clicking on Instantiate will display a list of contracts that have yet to be instantiated. A number of questions usually follow, but the one most used in the Verifish examples is the initLedger function. All of the contracts use this function to create a small list of JSON objects and create a new block in the ledger.
 
-1. Channels
+2. Channels
 The default channel is called mychannel. This name is also used on the IBM Test ledger so that local code can be used to access the remote platform without too much modification.
 
-1. Nodes
+2. Nodes
 The three basic nodes required for a basic blockchain instance appear here. They are the peer, certificate authority (ca) and the orderer. The orderer is in charge of ordering the requests on a first come first served basis.
-1. Organizations
+2. Organizations
 The organisations are organised around Membership Service Providers (MSPs). The orderer requires one and Org1MSP is provided for the Peer node. 
 
-With all of the above in place, a local blockchain instance is now available and may be accessed by the project code. The code in all of the projects is contained under the server folder. The main files of importance are the network.js and the testFunctions.js files. The network file acts as a server to requests sent from the test functions in testFunctionss.js. The code in network.js takes available information so that it has the correct credentials and is subsequently able to create a high level API call to the hyperledger fabric instance based on local configuration items. These will be explained later.
+With all of the above in place, a local blockchain instance is now available and may be accessed by the project code. The code in all of the projects is contained under the server folder. The main files of importance are the network.js and the testFunctions.js files. The network file acts as a server to requests sent from the test functions in testFunctions.js. The code in network.js takes available information so that it has the correct credentials and is subsequently able to create a high level API call to the hyperledger fabric instance based on local configuration items. These will be explained later.
 
 
 ### FABRIC GATEWAYS
