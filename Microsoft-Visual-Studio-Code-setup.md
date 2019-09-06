@@ -36,4 +36,4 @@ Click [here](https://github.com/kieran82/bc/wiki/Running-Local-Fabric) for a mor
 
 [Using the IBM VS Code Extension](https://github.com/kieran82/bc/wiki/Installing-code-to-local-Fabric)
 
-Explanation of projects.
+[Explanation of projects](https://github.com/kieran82/bc/wiki/Blockchain-Project-Structure)
