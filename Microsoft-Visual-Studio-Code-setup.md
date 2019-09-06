@@ -33,3 +33,4 @@ Within VS Code, go to the Extensions tab and search for IBM. It is more than lik
 After the extension has loaded, a box representing a 2d block should appear on the left panel in the VS Code window. Click on the box to instantiate the
 
 Click [here](https://github.com/kieran82/bc/wiki/Running-Local-Fabric) for a more detailed description on the workings of local fabric.
+
