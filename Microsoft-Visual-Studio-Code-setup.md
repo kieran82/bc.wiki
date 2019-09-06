@@ -30,7 +30,7 @@ The 1.36 version of VS Code can be downloaded from [VS Code 1.36](https://code.v
 
 Within VS Code, go to the Extensions tab and search for IBM. It is more than likely that the VS Code extension will appear at the top of the list. There is no choice but to install the latest version. Once that is done, it may be worth trying to see will it work. Version 1.6 failed when trying to establish itself as a blockchain enabled add-on.
 
-After the extension has loaded, a box representing a 2d block should appear on the left panel in the VS Code window. Click on the box to instantiate the
+After the extension has loaded, a box representing a 2d block should appear on the left panel in the VS Code window. Click on the box to instantiate the blockchain extension.
 
 Click [here](https://github.com/kieran82/bc/wiki/Running-Local-Fabric) for a more detailed description on the workings of local fabric.
 
