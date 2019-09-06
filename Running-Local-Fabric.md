@@ -11,7 +11,7 @@ The IBM VS Code extension creates a local run time environment in a hidden folde
 The packages folder stores contract code packages that are created when CTRL+SHIFT+P is used. This key combination will display the common commands that may be used in a typical blockchain project. These will appear in the top of the list. 
 
 _**Warning:**_
-Only the contract code needs to be packaged. Therefore, before calling the package command, ensure that you have used the lib folder as the opening folder i.e. using the Open Folder command in the File menu. Then when you call the package command, only the chain code will be packaged. Therefore you will also need to have a package.json file in this folder. The projects in the bc repository will all have examples of this.
+Only the contract code needs to be packaged. Therefore, before calling the package command, ensure that you have used the lib folder as the opening folder i.e. using the Open Folder command in the File menu. Then when you call the package command, only the chain code will be packaged. The lib folder must have its own package.json file which will only contain dependencies that are needed for running smart contract. The projects in the bc repository will all have examples of this.
 
 Different versions of the same contract can be packaged by changing the version number in the package.json file.
 
