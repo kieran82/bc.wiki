@@ -15,7 +15,7 @@ There are currently some issues with the latest VS Code (1.37) and the IBM exten
 
 Java is not required for Verifish applications. 
 **Node version 8.16.1 is required for running hyperledger fabric.**
-It may be best to also install Node Version Manager if newer versions are also required. NVM allows different versions to be used. For example, some of the future client application code may require newer versions of Node.js, therefore when developing these applications, being able to switch the development environment to a newer version may prove useful.
+It may be best to also install Node Version Manager if newer versions are also required for other areas of development. NVM allows different versions to be used. For example, some of the future client application code may require newer versions of Node.js, therefore when developing these applications, being able to switch the development environment to a newer version may prove useful.
 
 * node --version
 * npm --version
