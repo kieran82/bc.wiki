@@ -2,7 +2,7 @@
 VS Code opens software projects based on which folder has been opened. For example, the bc repository contains five separate blockchain projects. If you want to modify them all at once, the open the bc folder in VS Code and all of the other projects will be available for modification within the environment. Generally, you would only work on one at a time, so therefore it is wiser to open either of the sub-folders e.g. stock,orders, etc. 
 **Note:** If packaging a smart project, you must close the current environment and only open the lib folder. This will ensure that only the contract code is packaged.
 
-Go here for an explanation of the code.
+Go [here](https://github.com/kieran82/bc/wiki/Project-Code) for an explanation of the code.
 
 ## The Stock Blockchain Project
 The projects used in the bc repository are the culmination of learnings from IBM tutorials and other sources. The projects follow a familiar pattern that provides CRUD functions as well as a function that provides all history of change for a give key value pair. Each project contains two main folders
