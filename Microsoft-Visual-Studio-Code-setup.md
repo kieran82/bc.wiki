@@ -34,3 +34,4 @@ After the extension has loaded, a box representing a 2d block should appear on t
 
 Click [here](https://github.com/kieran82/bc/wiki/Running-Local-Fabric) for a more detailed description on the workings of local fabric.
 
+[Using the IBM VS Code Extension](https://github.com/kieran82/bc/wiki/Installing-code-to-local-Fabric)
