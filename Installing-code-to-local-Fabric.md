@@ -1,5 +1,5 @@
 # Introduction
-Code is installed the same way locally as it is on the IBM Platform. That gives the extension an advantage in that there is no need to re-package code for other environments - it all installs using the same method and single package file.
+Contract code (chaincode) is installed the same way locally as it is on the IBM Platform. That gives the extension an advantage in that there is no need to re-package code for other environments - it all installs using the same method and single package file.
 
 There is the facility to perform unit tests on the contract code which does save time ensuring that the code runs correctly before officially installing it on the local fabric.
 
@@ -22,7 +22,7 @@ There are four elements on display here.
 1. Smart Contracts
 This section displays the list of contracts installed as well as those that have been instantiated. A contract is not ready to be used unless it has been instantiated. Clicking on install will display the contents of $HOME/.fabric-vscode/packages. The contract already in use will not be displayed on the list.
 
-* Clicking on Instantiate will display a list of contracts that have yet to be instantiated. A number of questions usually follow, but the one most used in the Verifish examples is the initLedger function. All of the contracts use this function to create a small list of JSON objects and create a new block in the ledger.
+* Clicking on Instantiate will display a list of contracts that have yet to be instantiated. A number of questions will follow regarding which function to use, but the one most used in the Verifish examples is the initLedger function. All of the contracts use this function to create a small list of JSON objects and create a new block in the ledger. No parameters are reuqired.
 
 2. Channels
 The default channel is called mychannel. This name is also used on the IBM Test ledger so that local code can be used to access the remote platform without too much modification.
