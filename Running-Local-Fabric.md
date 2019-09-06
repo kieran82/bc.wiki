@@ -16,9 +16,9 @@ Only the contract code needs to be packaged. Therefore, before calling the packa
 Different versions of the same contract can be packaged by changing the version number in the package.json file.
 
 ## runtime
-The runtime folders contains all of the artefacts necessary to run a fully functional blockchain using docker containers for all of the major components e.g. a single peer, an orderer, a certificate authority, etc. Once the blockchain instance has been started, all of the items are can be viewed in the IBM extension panel.
+The runtime folders contains all of the artefacts necessary to run a fully functional blockchain using docker containers for all of the major components e.g. a single peer, an orderer, a certificate authority, etc. Once the blockchain instance has been started, all of the items can be viewed in the IBM extension panel.
 
-Within the runtime folder are the same items that would have to be created if an independent blockchain instance was required. At the top level are the shell programs used to create, run and stop the docker containers.
+Within the runtime folder are the same items that would be created if an independent blockchain instance was required. At the top level are the shell programs used to create, run and stop the docker containers.
 
 ## wallets
 The wallets folder contains the admin credentials for accessing the blockchain. If extra users are created within the IBM extension, their credentials will end up here under a folder named after the user name. All of the test examples use `User1@org1.example.com.` When you navigate to wallets/local_fabric_wallet, you will see a folder named after that user.
