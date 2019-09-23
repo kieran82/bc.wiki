@@ -18,3 +18,5 @@ The following instructions are applicable to all contracts. For this example, th
 ![Get SDK](https://github.com/kieran82/images/blob/master/IBM_connect_SDK.png)
 5. Choose Connect with SDK. The following window will appear. Choose the defaults as shown and download the profile JSON file for the Stock contract.
 ![Get Connection Profile](https://github.com/kieran82/images/blob/master/IBM_get_connection_profile.png)
+
+This file must be added to the client project in your VS Code i.e. the section above the lib (contract) folder, as it is a necessary source that provides the URLs to the entities of concern. 
