@@ -11,3 +11,5 @@ Another method of achieving the same objective is to use the IBM Blockchain exte
 Exporting a package will be a common task, so it is probably wise to always have the same destination for your exported packages e.g. name a folder as **CDS** or **cds** and always save your packages there. This will be useful later on when it comes to locating packages to install on the IBM Platform.
 
 While still using the IBM Blockchain extension, got to the **SMART CONTRACT PACKAGES** window. Right click on the package to be exported and choose **Export Package** from the popup menu. Navigate to and open your CDS folder and then click on the Export button.
+
+![Package Export dialog box.](https://github.com/kieran82/images/blob/master/package_export_dialog.png)
