@@ -5,4 +5,5 @@ The bc repository is a test area for creating and testing some blockchain scenar
 1. [VS Code Setup](https://github.com/kieran82/bc/wiki/Microsoft-Visual-Studio-Code-setup)
 1. [Running Local Fabric in VS Code](https://github.com/kieran82/bc/wiki/Running-Local-Fabric)
 1. [IBM Platform access and basic setup](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform)
+1. [sdsd](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform-Client-Code)
 
