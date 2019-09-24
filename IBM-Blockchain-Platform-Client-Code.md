@@ -2,3 +2,8 @@
 
 This section describes the steps required to enable remote access to the IBM Platform from a local Node.js program. It explains and describes the fundamental code and resource objects required before a remote call can be made to the IBM Blockchain Platform.
 
+## VS Code Project Structure
+To get this far, the available code will have been tested on the local fabric. In order to connect to the remote IBM blockchain instance, some configuration items will have to be changed and the contract code must be exported and installed on IBM Platform.
+
+
+
