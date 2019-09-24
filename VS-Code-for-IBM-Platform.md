@@ -70,10 +70,14 @@ Each project has a config.json file which provides configurable values for local
 * gatewayDiscovery \- this definition is used to declare that gateway discovery should be enabled and that localhost is to be ignored.
 
 **Note:**
-The user app-admin is created once on the IBM Blockchain Platform. Therefore, once the enrollAdmin.js program has run, there is no need to run it for subsequent projects using the same blockchain instance. The user User1@org1.example.com can be created for each separate project as it is a local user.
+The user app-admin is created once on the IBM Blockchain Platform. Therefore, once the enrollAdmin.js program has run, there is no need to run it for subsequent projects using the same blockchain instance. The user User1@org1.example.com can be created for each separate project as it is a local user. If there is no app-admin folder under wallet and the enrollAdmin.js fails because the user already exists, copy an app-admin folder from one of the other projects and then try to register the local user. If the new user was created then the current admin credentials are correct.
 
 
+### Project Configuration
 
+To allow a quick switch between local and remote blockchain access, there is a local_config.json and a remote_config.json file. The contents of either file can be copied into the config.json file. Ensure that the _caName_ URL matches the value in the profile file downloaded from the IBM Platform.
+
+In the `network.js` file, modify the getWallet method to point to the correct wallet path i.e. _wallet_ for remote access and _local\_fabric\_wallet_ for local access. There are more efficient ways to quickly switch between environments, but these changes can be left for the long winter nights. This suite of projects is a training ground to practise blockchain coding.
 
 
 
