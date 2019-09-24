@@ -2,6 +2,9 @@
 
 The bc repository is a test area for creating and testing some blockchain scenarios of relevance to Verifish. As well as providing code examples, there are also instructions on how to build a blockchain instance using VS Code as well as on the IBM Platform.
 
+### Wiki Updates
+If new pages or page modifications require images, then please save them to the following repository [Image Repository](https://github.com/kieran82/images)
+
 1. [VS Code Setup](https://github.com/kieran82/bc/wiki/Microsoft-Visual-Studio-Code-setup)
 1. [Running Local Fabric in VS Code](https://github.com/kieran82/bc/wiki/Running-Local-Fabric)
 1. [IBM Platform Client Code](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform-Client-Code)
