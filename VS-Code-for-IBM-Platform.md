@@ -10,6 +10,10 @@ Prior to installing code to the local fabric instance, a package file will have 
 
 Open the IBM Blockchain Console. The instructions for this can be found [here](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform). As the console is not directly related to the IBM Cloud Platform, it is better to create a shortcut to the console for easy access in the future. Once in the console, navigate to the Smart contract page.
 
+## Connection Profile
+
+After the smart contract has been instantiated, a JSON profile file must be downloaded and copied into the client project area. 
+
 ![Installed Smart Contracts](https://github.com/kieran82/images/blob/master/IBM_smart_contracts_installed.png)  
 
 Click on the blue Install smart contract button. A window will pop up on the right side of the screen as shown below.
