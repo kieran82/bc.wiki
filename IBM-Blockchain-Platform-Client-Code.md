@@ -5,5 +5,7 @@ This section describes the steps required to enable remote access to the IBM Pla
 ## VS Code Project Structure
 To get this far, the available code will have been tested on the local fabric. In order to connect to the remote IBM blockchain instance, some configuration items will have to be changed and the contract code must be exported and installed on IBM Platform.
 
+1. [IBM Platform access and basic setup](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform)
+
 
 
