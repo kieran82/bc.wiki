@@ -58,10 +58,19 @@ Each project has a config.json file which provides configurable values for local
 
     `"asLocalhost": false`
 
-  `}`
+    `}`
 
 `}`
 
+* connection_file \- points to the JSON file downloaded from the console. This should be copied into the project folder at same level as the config file, otherwise a path to the file will be required.
+* appAdmin and appAdminSecret \- These values will be used by the `enrollAdmin.js` program which creates the user on the IBM Platform and imports the security credentials into the `wallet` folder.
+* orgMSPID \- this points to a value referenced by the connection_file entry. It will be found under `organizations` which will then provide the URLs for the peers and certificate authorities.
+* caName \- this value is copied from the IBM profile file and provides a reference to the security cert and the URL to connect to the certificate authority.
+* userName \- this is the value given in all of the example projects. It is referenced by the `registerUser.js` program.
+* gatewayDiscovery \- this definition is used to declare that gateway discovery should be enabled and that localhost is to be ignored.
+
+**Note:**
+The user app-admin is created once on the IBM Blockchain Platform. Therefore, once the enrollAdmin.js program has run, there is no need to run it for subsequent projects using the same blockchain instance. The user User1@org1.example.com can be created for each separate project as it is a local user.
 
 
 
