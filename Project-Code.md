@@ -69,12 +69,12 @@ The call to this function is made from network.js which is in the server folder.
 Getting the values from the wallet is a repeatable operation so the code for that is held in the getWallet function. Many of the values used are obtained from the config.json file which is accessed at the top of the program. One of the items that needs to be changed when running the code is the path to the wallet. If it is running against local fabric, then the folder needs to be changed to local_fabric_wallet, otherwise it should point to the wallet folder.
 
 The basic steps used are as follows:
-1. Get the path to the wallet so that a new FileSystemWallet can be created.
+1. Get the path to the wallet so that a new FileSystemWallet object can be created.
 1. Use the FileSystemWallet object to verify that the user has credentials to access the blockchain.
 1. Create a Gateway object using the path to the profile.json file as an input.
-1. Provide the username found in the config and provide the gateway details from the config and use these to try and connect to the blockchain instance.
+1. Provide the username found in the config and get the gateway details from the config file. Use these to try and connect to the blockchain instance.
 1. Once the Gateway object has been created, use it to connect to the channel containing the smart contract.
 1. Get an instance of the contract code. This will allow you to make the calls using the functions in stock-contract.js
-1. Make a call using `const retVal = await contract.submitTransaction('stockExists', stockId);`. The function being used is passed in as a string parameter and the key value is the second parameter. The code is forced to wait for the reply by using the await construct.
+1. Make a call by using `const retVal = await contract.submitTransaction('stockExists', stockId);`. The function being used is passed in as a string parameter and the key value to search on is the second parameter. The code is forced to wait for the reply by using the await construct.
 1. After the code is finished, it disconnects from the blockchain instance.
 
