@@ -1,7 +1,7 @@
 # Examining Project Code
 The project code works at a very simple level in that it makes use of the fabric libraries and APIs to modify and connect with a blockchain instance. The chaincode has very little logic in it other than the ability to perform CRUD operations.
 
-There are other code files around that have been inherited from IBM tutorial. These are explained here.
+There are other code files around that have been inherited from IBM tutorials. These are explained here.
 
 ## Code example
 The contract, or chaincode, is contained in stock-contract.js in the lib folder. One of its most basic functions is the one that checks for the existence of a key. It is written as follows
