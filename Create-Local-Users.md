@@ -1,1 +1,21 @@
+# Create User for Local fabric
+
+The local fabric instance comes with a ready made admin user. In the examples used in the **bc** repository, there is a common user called sdsd. Once this user has been created to work against the current fabric instance, the folder containing the certs can be copied to other projects, thereby allowing the same user access to the different contracts. If the fabric instance is "torn down", the user credentials will be invalid for all of the projects, therefore the following procedure will have to be repeated.
+
+## Create User1 \@org1.example.com
+
+If the local fabric instance is running, open the IBM extension and navigate to the following area, as shown below.
+
+![Create a new user](https://github.com/kieran82/images/blob/master/fabric_create_user.png)
+
+Right click on the line highlighted in blue - ca-org1.example.com - and select `Create identity (register and enroll)`. Enter the name of the user into the dialog box that drops down from the top of the VS Code window and then press return.
+
+![User name dialog](https://github.com/kieran82/images/blob/master/fabric_user_creation_dialog.png)
+
+![Add a test user](https://github.com/kieran82/images/blob/master/fabric_add_test_user.png)
+
+Accept the other defaults provided by the dialog box by pressing return each time. After the process has finished, the new user can be found in `$HOME/.fabric-vscode/wallets/local_fabric_wallet`, as shown in the following screen shot.
+
+![Local fabric wallet](https://github.com/kieran82/images/blob/master/fabric_local_fabric_wallet.png)
+
 # Create User for Remote Access
