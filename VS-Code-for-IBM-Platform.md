@@ -77,7 +77,7 @@ The user app-admin is created once on the IBM Blockchain Platform. Therefore, on
 
 To allow a quick switch between local and remote blockchain access, there is a local_config.json and a remote_config.json file. The contents of either file can be copied into the config.json file. Ensure that the _caName_ URL matches the value in the profile file downloaded from the IBM Platform.
 
-In the `network.js` file, modify the getWallet method to point to the correct wallet path i.e. _wallet_ for remote access and _local\_fabric\_wallet_ for local access. There are more efficient ways to quickly switch between environments, but these changes can be left for the long winter nights. This suite of projects is a training ground to practise blockchain coding.
+In the `network.js` file, modify the getWallet method to point to the correct wallet path i.e. **_wallet_ for remote access and _local\_fabric\_wallet_ for local access**. There are more efficient ways to quickly switch between environments, but these changes can be left for the long winter nights. This suite of projects is a training ground to practise blockchain coding.
 
 
 
