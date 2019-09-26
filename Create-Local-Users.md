@@ -19,3 +19,20 @@ Accept the other defaults provided by the dialog box by pressing return each tim
 ![Local fabric wallet](https://github.com/kieran82/images/blob/master/fabric_local_fabric_wallet.png)
 
 # Create User for Remote Access
+
+Currently registered users on the IBM Platform can be viewed by opening the Org1 CA node, as shown below.
+![Registered users](https://github.com/kieran82/images/blob/master/IBM_Registered_users.png)
+
+To create a new user, click on the Register user button situated over the current list of users. You will be presented with the following screen. Ensure that the user type is **client**.
+
+![User registration step 1](https://github.com/kieran82/images/blob/master/IBM_register_user_step_1.png)
+
+click on Next at the bottom of the screen to continue.
+
+Click on the Add attribute button and the following screen will be displayed.
+
+![Register user step 2](https://github.com/kieran82/images/blob/master/IBM_register_user_step_2.png)
+
+Add the attribute hf.Register.Roles = * and click on Register user on the bottom of the screen.
+
+
