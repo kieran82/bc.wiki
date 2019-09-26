@@ -35,4 +35,7 @@ Click on the Add attribute button and the following screen will be displayed.
 
 Add the attribute hf.Register.Roles = * and click on Register user on the bottom of the screen.
 
+Having this user in place will allow the enrollAdmin.js program to download the security credentials for this user and will place them in the wallet folder. Once the admin user is present, the user User1@org1.example.com can now be created by running the registerUser.js program. This user will also be added to the wallet folder.
+
+As both users will now be registered, to them on other projects, simply copy the two folders from the wallet folder in the current project into any new project that requires them.
 
