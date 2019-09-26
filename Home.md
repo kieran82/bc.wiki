@@ -9,4 +9,5 @@ If new pages or page modifications require images, then please save them to the 
 1. [VS Code Setup](https://github.com/kieran82/bc/wiki/Microsoft-Visual-Studio-Code-setup)
 1. [Running Local Fabric in VS Code](https://github.com/kieran82/bc/wiki/Running-Local-Fabric)
 1. [IBM Platform Client Code](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform-Client-Code)
+1. [Coding for Multiple Contracts](https://github.com/kieran82/bc/wiki/Coding-for-Multiple-Contracts)
 
