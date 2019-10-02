@@ -4,9 +4,14 @@ CouchDB is the default database for storing the world state of the blockchain. I
 
 ## Accessing CouchDB
 
-There is an inbuilt web interface built into CouchDB which can be accessed using the following URL `http://localhost:17055/_utils`. Port 17055 is provided by the local docker container hosting CouchDB. The CouchDB default port is usually 5984, but as the database is running within a docker container, port 17055 is used instead. The aforementioned port 17055 is available only when the CouchDB database that is provided as part of the IBM local fabric is used. The definition for this container can be found under the /home/$HOME/.fabric-vscode/runtime folder in docker-compose.yml. The following is an extract from this file showing the port mapping.
+There is an inbuilt web interface built into CouchDB which can be accessed using the following URL **`http://localhost:17055/_utils`**. Port 17055 is provided by the local docker container hosting CouchDB. The CouchDB default port is usually 5984, but as the database is running within a docker container, port 17055 is used instead. The aforementioned port 17055 is available only when the CouchDB database that is provided as part of the IBM local fabric is used. The definition for this container can be found under the /home/$HOME/.fabric-vscode/runtime folder in docker-compose.yml. The following is an extract from this file showing the port mapping.
 
 `    ports:
       - 17055:5984`
 
+## Using Web Interface
+
+After navigating to the URL shown in the previous section
+
+![Opening Screen](https://github.com/kieran82/images/blob/master/CouchDB_opening_screen.png)
 
