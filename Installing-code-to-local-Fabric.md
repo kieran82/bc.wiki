@@ -41,6 +41,6 @@ This will default to the local fabric when it is running. It is also possible to
 ### FABRIC WALLETS
 The wallets refer to the areas where cryptographic credentials are stored for the various users. The `User@org1.example.com` user was created by right clicking the ca.org1.example.com item under Nodes in the LOCAL_FABRIC_OPS panel. This user name was inherited from tutorials so it can become more meaningful in a production or non-experimental code phase.
 
-**Note:** Within the server folder, there is also a local_fabric_wallet folder. Any new user created in the aforementioned manner should be copied to this folder. In general, it is safe to copy the entire contents of $HOME/.fabric-vscode/wallets/local_fabric_wallet to the local_fabric_wallet under the server folder.
+**Note:** Within the server folder, there is also a local_fabric_wallet folder. Any new user created in the aforementioned manner should be copied to this folder. In general, it is safe to copy the entire contents of $HOME/.fabric-vscode/wallets/local_fabric_wallet to the local_fabric_wallet under the server folder. The IBM VS Code extension also provides help with this. In the FABRIC WALLETS tab on the left, right click on local_fabric_wallet and choose `Export Wallet` from the popup menu. This will provide a dialogue box from which the destination for the local wallet can be chosen. For the current projects, the folder goes under the server folder.
 
  
