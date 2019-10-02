@@ -10,5 +10,5 @@ If new pages or page modifications require images, then please save them to the 
 1. [Running Local Fabric in VS Code](https://github.com/kieran82/bc/wiki/Running-Local-Fabric)
 1. [IBM Platform Client Code](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform-Client-Code)
 1. [Coding for Multiple Contracts](https://github.com/kieran82/bc/wiki/Coding-for-Multiple-Contracts)
-1. CouchDB
+1. [CouchDB](https://github.com/kieran82/bc/wiki/Using-CouchDB)
 
