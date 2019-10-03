@@ -17,5 +17,13 @@ After navigating to the URL shown in the previous section, the following page sh
 
 ![Opening Screen](https://github.com/kieran82/images/blob/master/CouchDB_opening_screen.png)
 
+Clicking on a database link brings up a more detailed view of the records and the available operations that may be performed on the current database.
 
+![CouchDB Database detail](https://github.com/kieran82/images/blob/master/CouchDB-data-view.png)
+
+### Database Queries
+
+It is possible to test queries by using the `Run a Query with Mango` menu option. The following is an example of a basic test query.
+
+![Mango Query](https://github.com/kieran82/images/blob/master/Couchdb-query.png)
 
