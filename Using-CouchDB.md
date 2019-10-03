@@ -11,7 +11,11 @@ There is an inbuilt web interface built into CouchDB which can be accessed using
 
 ## Using Web Interface
 
-After navigating to the URL shown in the previous section
+**Note:** Ensure that local fabric is running before trying to view databases in a browser.
+
+After navigating to the URL shown in the previous section, the following page should appear on your browser.
 
 ![Opening Screen](https://github.com/kieran82/images/blob/master/CouchDB_opening_screen.png)
+
+
 
