@@ -6,6 +6,6 @@ If the current session is invalid, you will be directed to the login page and th
 
 ## New User Console Connection
 
-Connecting to the console does not guarantee that you have full access to the blockchain artefacts. Only the browser that was used to create the blockchain will have the ability to view everything. That is because the credentials required to access blockchain are available to the user session. Any other browser on the user  or other machine will have to load the credentials manually. The instructions on how to do this are next.
+Connecting to the console does not guarantee that you have full access to the blockchain artefacts. Only the browser that was used to create the blockchain will have the ability to view everything. That is because the credentials required to access blockchain are available to the user session. Any other browser on the user  or other machine will have to load the credentials manually. The instructions on how to do this are described here.
 
 
