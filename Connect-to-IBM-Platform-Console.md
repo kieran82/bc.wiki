@@ -56,3 +56,11 @@ Click on `Existing identity` and select `Org1 CA Identity` from the drop down li
 The Org1 CA screen will update itself to something like the following.
 
 ![Org1 CA Identity is associated to the Org1 CA node.](https://github.com/kieran82/images/blob/master/wallet_org1_ca_complete.png)
+
+Repeat the previous task for the remaining nodes. Choose the appropriate value from the drop down list of possibilities. The naming conventions allow for easy cross matching. For the Peer Org1 node, choose `Org1 Admin`.
+
+After the four nodes have been updated, the IBM Blockchain Platform is now available for use on the new browser.
+
+**Note:**
+
+Keep the JSON files in a safe location so that they can be used again if other browsers need to access the Console.
