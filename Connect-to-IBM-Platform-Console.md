@@ -20,3 +20,18 @@ Click on the `Org1 CA Identity` box and the following window will open on the ri
 
 Click on the `Export Identity` button and a file called Org1 CA Identity_identity.json will be download. Keep this file for use later. Perform the same task for the remaining three identities and have the files ready for use in a different browser.
 
+## Connect using a different Browser
+
+If you open the console in a different browser using the same login credentials, the Wallet screen will look like the one shown below.
+
+![Wallet with no identities](https://github.com/kieran82/images/blob/master/wallet_no_identity.png)
+
+Click on the `Add Identity` button and the following window will appear on the right side of the screen.
+
+![Add identity to the Wallet](https://github.com/kieran82/images/blob/master/wallet_add_identity.png)
+
+Click on the `Upload JSON` buton and click on the `Add files` button. Choose the file `Org1 CA Identity_identity.json` that was downloaded previously, and then click `Add Identity` to complete the operation. Once complete, the Org1 CA Identity will be present in the wallet, as shown in the following screen shot.
+
+![Identity added to Wallet](https://github.com/kieran82/images/blob/master/wallet_identity_added.png)
+
+
