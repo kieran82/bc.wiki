@@ -34,4 +34,7 @@ Click on the `Upload JSON` buton and click on the `Add files` button. Choose the
 
 ![Identity added to Wallet](https://github.com/kieran82/images/blob/master/wallet_identity_added.png)
 
+Repeat the same operation for the other three identities. When finished, the Wallet should look like the screen shown below.
+
+
 
