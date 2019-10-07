@@ -36,5 +36,23 @@ Click on the `Upload JSON` buton and click on the `Add files` button. Choose the
 
 Repeat the same operation for the other three identities. When finished, the Wallet should look like the screen shown below.
 
+![Wallet contains all identities](https://github.com/kieran82/images/blob/master/wallet_filled.png)
 
+## Associate Identies
 
+After all of the identities have been saved to the Wallet, the next task is to associate those identities with the different nodes. Go to the Nodes section and click on the `Org1 CA` node.
+![All Nodes](https://github.com/kieran82/images/blob/master/wallet_nodes.png)
+The following window is displayed.
+![Associate Identity](https://github.com/kieran82/images/blob/master/wallet_org1_ca_add_identity.png)
+
+Click on the `Associate identity` button. The following window will appear on the right side of the screen.
+
+![Associate Existing Identity](https://github.com/kieran82/images/blob/master/wallet_org1_ca_associate_identity.png)
+
+Click on `Existing identity` and select `Org1 CA Identity` from the drop down list. Click on `Associate identity` to complete the operation.
+
+![Associate Org1 CA Identity](https://github.com/kieran82/images/blob/master/wallet_associate_identity_complete.png)
+
+The Org1 CA screen will update itself to something like the following.
+
+![Org1 CA Identity is associated to the Org1 CA node.](https://github.com/kieran82/images/blob/master/wallet_org1_ca_complete.png)
