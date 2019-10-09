@@ -10,7 +10,9 @@ The primary creator of the current blockchain instance should login to the conso
 1. Org1 Admin
 1. Org1 CA Identity
 
-These entities are specific to the Verifish development environment. Production and other environments will have different names, possibly more pertinent to the name of the business. all of the above can be found in the Wallet section in the Console window, as shown below.
+Go to the [identities](https://github.com/kieran82/bc/tree/master/identities) repository to view the latest identity files. Any new or updated identity files should be saved here.
+
+These entities are specific to the Verifish development environment. Production and other environments will have different names, possibly more pertinent to the name of the business. All of the above can be found in the Wallet section in the Console window, as shown below.
 
 ![Wallet](https://github.com/kieran82/images/blob/master/wallet.png)
 
