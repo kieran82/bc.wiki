@@ -15,7 +15,7 @@ The only modification done here was to use the configuration value for the walle
 
 ### Function Modifications
 
-Where previously values such as the contract name and the contract function were hard code, they are now substituted by parameter values. The following is an example of network.js function dedicated to reading the `rawmaterials` contract. It is followed by the revised method that uses parameters instead.
+Where previously values such as the contract name and the contract function were hard coded, they are now substituted by parameter values. The following is an example of a network.js function dedicated to reading the `rawmaterials` contract. It is followed by the revised method that uses parameters instead.
 
 `exports.readRawMaterial = async (batchId) \=> {
 
