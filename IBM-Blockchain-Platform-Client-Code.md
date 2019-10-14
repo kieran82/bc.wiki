@@ -7,7 +7,7 @@ To get this far, the available code will have been tested on the local fabric. I
 
 ## Remote Debugging
 
-If there are issues with code not installing or instantiating on the IBM Platform, follow the `IBM Platform Logs` link for instructions on how to view the platform log files.
+If there are issues with code not installing or instantiating on the IBM Platform, follow the `IBM Platform Logs` link below for instructions on how to view the platform log files.
 
 1. [Connecting to IBM Platform with VS Code](https://github.com/kieran82/bc/wiki/VS-Code-for-IBM-Platform)
 1. [IBM Platform access and basic setup](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform)
