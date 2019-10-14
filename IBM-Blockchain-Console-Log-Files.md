@@ -37,6 +37,22 @@ Click on the `Kubernates dashboard` button on the top right of the screen. The f
 ![Kubernates Dashboard](https://github.com/kieran82/images/blob/master/Kubernates_dashboard.png)
 
 Change from the default namespace by clicking on the dropdown list in the Namespace section. Select `n29a8bc` from the drop down list.
+
 ![Namespace selection](https://github.com/kieran82/images/blob/master/kube_namespace_selection.png)
+
 This number is found throughout the blockchain platform. It forms part of the URL to all of the components e.g. _https://n29a8bc-peerorg1-..._ is part of the grpc command to Peer1. Other occurrences of this namespace may be found in the JSON profile files used to connect local code to the IBM Blockchain Platform.
+
+In the `Workloads` section, click on `Pods`. The following will be displayed.
+
+![Kubernates Pods](https://github.com/kieran82/images/blob/master/Kubernates_Pods.png)
+
+As an example, click on the link containing `peerorg1`. This will lead to a screen similar to the following.
+
+![Peer1 Pod](https://github.com/kieran82/images/blob/master/Kubernates_peer1.png)
+
+Next click on the Logs link at the top of the page. This will lead to a screen similar to the following.
+
+![Kubernates Peer1 logs](https://github.com/kieran82/images/blob/master/Kubernates_peer1_logs.png)
+
+This window provides many options and facilities to download the files, change the refresh rate, etc.
 
