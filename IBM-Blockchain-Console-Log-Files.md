@@ -28,3 +28,11 @@ In the section identified as `Resource summary`, click on the `Clusters` link. T
 
 ![Resource List](https://github.com/kieran82/images/blob/master/Dashboard_resource_list.png)
 
+Click on the `mycluster` link and the following window will be displayed.
+
+![IBM Cluster](https://github.com/kieran82/images/blob/master/Mycluster.png)
+
+Click on the `Kubernates dashboard` button on the top right of the screen. The following screen will appear.
+
+![Kubernates Dashboard](https://github.com/kieran82/images/blob/master/Kubernates_dashboard.png)
+
