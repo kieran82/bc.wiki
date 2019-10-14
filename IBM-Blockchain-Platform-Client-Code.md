@@ -8,6 +8,7 @@ To get this far, the available code will have been tested on the local fabric. I
 1. [Connecting to IBM Platform with VS Code](https://github.com/kieran82/bc/wiki/VS-Code-for-IBM-Platform)
 1. [IBM Platform access and basic setup](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform)
 1. [IBM Console](https://github.com/kieran82/bc/wiki/IBM-console) 
+1. [IBM Platform Logs](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Console-Log-Files)
 
 
 
