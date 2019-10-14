@@ -50,7 +50,7 @@ As an example, click on the link containing `peerorg1`. This will lead to a scre
 
 ![Peer1 Pod](https://github.com/kieran82/images/blob/master/Kubernates_peer1.png)
 
-Next click on the Logs link at the top of the page. This will lead to a screen similar to the following.
+Next click on the Logs link at the top of the page. The log file is now displayed.
 
 ![Kubernates Peer1 logs](https://github.com/kieran82/images/blob/master/Kubernates_peer1_logs.png)
 
