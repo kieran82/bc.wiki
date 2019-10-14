@@ -1,6 +1,6 @@
 # Accessing IBM Log Files
 
-A more detailed explanation can be found [here](https://marineapps.sharepoint.com/:b:/s/Verifish/EfkNWx2kXTVMkxXSQQadtogBad1_m0Ibr-185HMbhGYGeA?e=JKeMq6). The document at the end of the link describes how to ensure that the fundamental elements of the Blockchain Platform are working correctly,including all of the items to examine. This wiki page describes the actions necessary to access the log files directly from the console.
+A more detailed explanation can be found [here](https://marineapps.sharepoint.com/:b:/s/Verifish/EfkNWx2kXTVMkxXSQQadtogBad1_m0Ibr-185HMbhGYGeA?e=JKeMq6). The document at the end of the link describes how to ensure that the fundamental elements of the Blockchain Platform are working correctly,including all of the items to examine. This wiki page is similar in substance and is replicated on the wiki to make it more accessible from other wiki pages.
 
 ## Examine Console Settings
 
@@ -16,4 +16,15 @@ The logs can be accessed by changing the current Console URL to the following e.
 
 ![List of logging links.](https://github.com/kieran82/images/blob/master/Logging_list.png)
 
-Clicking on the athena.log link will open up the log for the Console. It shows the items accessed and at what time. However, this log will no help when it comes to chaincode installation or instantiation issues.
+Clicking on the athena.log link will open up the log for the Console. It shows the items accessed and at what time. However, this log will not help when it comes to chaincode installation or instantiation issues.
+
+## Debugging with Log files.
+
+The first step is to gain access to the Dashboard on the IBM Blockchain Platform by using the following [link](https://cloud.ibm.com/login). If the Dashboard is not presented automatically, click on the hamburger link on the top left to bring up the following menu. Then click on the Dashboard link.
+
+![Menu Selection](https://github.com/kieran82/images/blob/master/Dashboard_link.png)
+
+In the section identified as `Resource summary`, click on the `Clusters` link. The following window will be displayed.
+
+![Resource List](https://github.com/kieran82/images/blob/master/Dashboard_resource_list.png)
+
