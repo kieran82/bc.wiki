@@ -39,3 +39,4 @@ Click on the `Kubernates dashboard` button on the top right of the screen. The f
 Change from the default namespace by clicking on the dropdown list in the Namespace section. Select `n29a8bc` from the drop down list.
 ![Namespace selection](https://github.com/kieran82/images/blob/master/kube_namespace_selection.png)
 This number is found throughout the blockchain platform. It forms part of the URL to all of the components e.g. _https://n29a8bc-peerorg1-..._ is part of the grpc command to Peer1. Other occurrences of this namespace may be found in the JSON profile files used to connect local code to the IBM Blockchain Platform.
+
