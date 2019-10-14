@@ -12,7 +12,7 @@ Ensure that the Server Logging Level is set to `All`.
 
 ## URL to Console Logs
 
-The logs for console activity can be accessed by changing the current Console URL to the following e.g. `https://293c1c9864a04395ba4fab9bd24d3605-optools.euc02.blockchain.cloud.ibm.com/settings` becomes `https://293c1c9864a04395ba4fab9bd24d3605-optools.euc02.blockchain.cloud.ibm.com/api/v1/logs`. These URLs are based on the current ones in use at the time of writing. The following list will be presented in the browser window.
+The logs for console activity can be accessed by changing the current Console URL to the following e.g. https://293c1c9864a04395ba4fab9bd24d3605-optools.euc02.blockchain.cloud.ibm.com/settings becomes https://293c1c9864a04395ba4fab9bd24d3605-optools.euc02.blockchain.cloud.ibm.com/api/v1/logs. These URLs are based on the current ones in use at the time of writing. The following list will be presented in the browser window.
 
 ![List of logging links.](https://github.com/kieran82/images/blob/master/Logging_list.png)
 
