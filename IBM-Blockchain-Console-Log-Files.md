@@ -54,5 +54,6 @@ Next click on the Logs link at the top of the page. This will lead to a screen s
 
 ![Kubernates Peer1 logs](https://github.com/kieran82/images/blob/master/Kubernates_peer1_logs.png)
 
-This window provides many options and facilities to download the files, change the refresh rate, etc.
+This window provides many options and facilities to download the files, change the refresh rate, etc. To view logs for chaincode, select `Logs from fluentd`. If all else appears to be working, this should be the first place to look when trying to identify coding issues.
+
 
