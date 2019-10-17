@@ -22,7 +22,7 @@ where `$HOME` represents the name of the current machine user. For a server, thi
 
 The docker folder has the lock symbol which means that it is not available to the currently logged in user.
 
-Any previously created images will no longer be available - . When running the IBM Extension again, all of the docker images will be re-created, so it will take time to start up. Once the images have been created, startup times will be much faster thereafter.
+Any previously created images will no longer be available. When running the IBM Extension again, all of the docker images will be re-created, so it will take time to start up. Once the images have been created, startup times will be much faster thereafter.
 
 
 
