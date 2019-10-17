@@ -10,10 +10,19 @@ When docker runs on the local machine, all of the containers and images are held
 
 On a Linux system, navigate to /etc/docker as root. There is a good chance that this directory may only contain a single file called key.json. Create a new file called daemon.json - the fastest way may be to use the touch command e.g. `touch daemon.json`. After the file has been created, open it for editing, either while still as root or through using sudo with an editor if no longer logged in as root. Enter the following lines:
 
-{
-   "graph": "/home/$HOME/docker/"
-}
+`{`
 
-where `$HOME` represents the name of the current machine user. For a server, this may point to a different mount or else some area that is available to all administrators. There is no need to create the docker folder in advance. Once the file has been saved, restart the docker daemon and the docker folder should look like this on your system.
+   `"graph": "/home/$HOME/docker/"`
+
+`}`
+
+where `$HOME` represents the name of the current machine user. For a server, this may point to a different mount or else some area that is available to all administrators. There is no need to create the docker folder in advance. Once the file has been saved, restart the docker daemon and the docker folder should look like this on your system - (Linux Mint).
+
+![Docker at home](https://github.com/kieran82/images/blob/master/Docker_home.png)
+
+The docker folder has the lock symbol which means that it is not available to the currently logged in user.
+
+Any previously created images will no longer be available - . When running the IBM Extension again, all of the docker images will be re-created, so it will take time to start up. Once the images have been created, startup times will be much faster thereafter.
+
 
 
