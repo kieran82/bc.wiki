@@ -17,8 +17,3 @@ On a Linux system, navigate to /etc/docker as root. There is a good chance that 
 where `$HOME` represents the name of the current machine user. For a server, this may point to a different mount or else some area that is available to all administrators. There is no need to create the docker folder in advance. Once the file has been saved, restart the docker daemon and the docker folder should look like this on your system.
 
 
-
-
-
-/home/jerome/docker/"
-
