@@ -27,3 +27,35 @@ It is possible to test queries by using the `Run a Query with Mango` menu option
 
 ![Mango Query](https://github.com/kieran82/images/blob/master/Couchdb-query.png)
 
+### Installing Indexes
+
+Indexes may be created using the Mango Query option, which will be fine for local development and testing. However, there is no direct access to a web UI on the IBM site, so indexes cannot be installed this way. First use the local CouchDB to test the index creation JSON and that the right results and order appear after a query is run. To test an alternative method of installation, remove the working query from CouchDB and go to the project in VS Code.
+
+Open the `lib` folder, or whichever folder contains the smart contract code and add the following folder structure
+
+`META-INF/statedb/couchdb/indexes`
+
+Within this folder place the JSON files that describe the indexes to use. The following is an example of a typical index file.
+`{
+  "index": {
+    "fields": [
+      "sourceBatchId"
+    ]
+  },
+  "ddoc": "indexBatchIdoc",
+  "name": "indexBatchId",
+  "type": "json"
+}`
+
+Before creating a new Smart Contract Package, test the test of the file by entering it into the index creation text box, as shown next.
+
+![Index Creation](https://github.com/kieran82/images/blob/master/CouchDB_index_screen.png)
+
+Create the index and test it again. Ensure the results are in the correct order e.g. ascending is the default. Remove the index again and run the same test query. A different order will be used, more likely the results will be returned in the order of creation.
+
+Back at VS Code, create a new Smart Contract Package and upgrade the existing version in the local blockchain instance. Return to CouchDB and check the indexes by opening the `manage indexes` screen. The new index should be present. An example is shown next.
+
+![Index List](https://github.com/kieran82/images/blob/master/CouchDB-index-list.png)
+
+Test the index using Node.js contract testing code. Perform the same queries using the Mango query runner window. The results and ordering should be the same for each test.
+
