@@ -38,6 +38,8 @@ If this doesn't work then the private key will need to be regenerated.
 
 **Links**
 
-https://ie.godaddy.com/help/apache-renew-a-certificate-5347
-https://www.trustzone.com/support/apache-openssl-csr-create/ <br />
-https://www.wpbeginner.com/wp-tutorials/how-to-fix-common-ssl-issues-in-wordpress-beginners-guide/ </br>
+[GoDaddy](https://ie.godaddy.com/help/apache-renew-a-certificate-5347)
+
+[Trust Zone](https://www.trustzone.com/support/apache-openssl-csr-create/)
+
+[Wordpress Help Guide](https://www.wpbeginner.com/wp-tutorials/how-to-fix-common-ssl-issues-in-wordpress-beginners-guide/)
