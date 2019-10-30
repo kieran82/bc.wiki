@@ -22,3 +22,7 @@ After a short period of time, the following structure should appear in the Explo
 Expand the lib folder and you will see that the basic contract for the asset was created automatically.
 
 ![Basic Contract code](https://github.com/kieran82/images/blob/master/VS-contract-code.png)
+
+## Additional Steps
+
+At this point, there is no `node_modules` folder, so none of the Node.js libraries are available. Consequently, neither are the Node HyperLedger Fabric modules.
