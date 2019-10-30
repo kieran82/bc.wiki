@@ -20,7 +20,9 @@ Copy the files to a safe location e.g. etc/ssl/certs/verifish.
 
 **Step 7\:** Restart apache  - `sudo service apache2 restart`
 
-**Problems**
+***
+
+## Problems
 
 If this doesn't work then the private key will need to be regenerated.
 
