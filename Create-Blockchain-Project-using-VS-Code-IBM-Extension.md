@@ -1,5 +1,8 @@
 # Create a Blockchain Project
 
+**Note:**
+Ensure the Node version 8 is the current default. The project creation may not complete correctly if the wrong version is used. Only version 8 contains the Fabric specific modules which are found in the node_modules folder.
+
 First, create a holding folder where all of the project artefacts can be stored. Open VS Code and close any existing projects if they are opened automatically. The current blockchain development area is under an umbrella folder called `bc`. For current and experiment blockchain work, create a new folder - `batchFeed` - under bc as shown in the following screen shot. Then use the `File` menu to open that folder. That is where the new blockchain project will be stored.
 
 ## IBM Extension - Create a Project
@@ -23,6 +26,12 @@ Expand the lib folder and you will see that the basic contract for the asset was
 
 ![Basic Contract code](https://github.com/kieran82/images/blob/master/VS-contract-code.png)
 
-## Additional Steps
+## Check Your Project
 
-At this point, there is no `node_modules` folder, so none of the Node.js libraries are available. Consequently, neither are the Node HyperLedger Fabric modules.
+An easy way to see if your project is fully functional is to try and run the test program found in the `test` folder. Open the test program that was created by the IBM Blockchain extension. Click on the `Run Test` attribute as shown next.
+
+![Run a test](https://github.com/kieran82/images/blob/master/VS-code-test-program.png)
+
+If the project was created and installed correctly, output similar to the following will be displayed in the terminal window at the bottom of the screen.
+
+![Test Run Results](https://github.com/kieran82/images/blob/master/VS-code-test.png)
