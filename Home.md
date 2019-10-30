@@ -13,4 +13,5 @@ If new pages or page modifications require images, then please save them to the 
 1. [CouchDB](https://github.com/kieran82/bc/wiki/Using-CouchDB)
 1. [IBM Platform Logs](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Console-Log-Files)
 1. [Docker](https://github.com/kieran82/bc/wiki/Docker)
+1. [Adding a new SSL Certificate](https://github.com/kieran82/bc/wiki/SSL-Certificate)
 
