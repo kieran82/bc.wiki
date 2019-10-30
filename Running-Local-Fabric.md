@@ -1,4 +1,6 @@
 # Local Fabric
+
+Follow [this link](https://github.com/kieran82/bc/wiki/Create-Blockchain-Project-using-VS-Code-IBM-Extension) to see how a blockchain VS Code Project is created. 
 The IBM VS Code extension creates a local run time environment in a hidden folder called .fabric-vscode. This will normally be situated under the home folder of the user that installed the extension. It is made up of a number of folders and will normally have the following 
 
 `packages`
