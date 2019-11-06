@@ -1,6 +1,8 @@
 # CouchDB
 
-1. [dffd](create-index-using-curl)
+1. [Queries](https://github.com/kieran82/bc/wiki/Using-CouchDB/_edit#database-queries)
+1. [Install index with Smart Contract](https://github.com/kieran82/bc/wiki/Using-CouchDB/_edit#installing-indexes)
+1. [Create Index using cURL](https://github.com/kieran82/bc/wiki/Using-CouchDB/_edit#create-index-using-curl)
 
 CouchDB is the default database for storing the world state of the blockchain. In Hyperledger Fabric, all transactions are stored in blockchain, but the most recent versions are also stored in a NoSQL database called CouchDB. This arrangement means that any current data can be retrieved much quicker by searching CouchDB rather than using the blockchain file. Updates to existing records are also overwritten with the latest version so that the world state is always available from this source.
 
