@@ -63,3 +63,21 @@ Back at VS Code, create a new Smart Contract Package and upgrade the existing ve
 
 Test the index using Node.js contract testing code. Perform the same queries using the Mango query runner window. The results and ordering should be the same for each test.
 
+### Create Index using cURL
+
+If you want to create an index in CouchDB without going through the web interface, it is possible to do it by using an HTTP POST. The following is an example of a curl command to do this.
+
+`curl -H "Content-Type: application/json" \
+--request POST \
+--data '{  "index": { "fields": ["BatchId"] },  "ddoc": "indexBatchIdoc",  "name": "indexBatchId",  "type": "json"}' \
+http://localhost:17055/mychannel_batchfeed/_index`
+
+After running the command, the ouput below was received in the terminal session.
+
+`> http://localhost:17055/mychannel_batchfeed/_index
+{"result":"created","id":"_design/indexBatchIdoc","name":"indexBatchId"}
+`
+The index was subsequently verified in the CouchDB web interface, as shown below. 
+
+**Note:*
+The first query on the BatchId was slow, probably because the index was being built. Subsequent searches were as fast as those that used the document ID, e.g. using  "_id" as the search term.
