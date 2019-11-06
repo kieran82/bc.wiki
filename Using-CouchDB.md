@@ -75,10 +75,9 @@ http://localhost:17055/mychannel_batchfeed/_index`
 After running the command, the ouput below was received in the terminal session.
 
 `> http://localhost:17055/mychannel_batchfeed/_index
-{"result":"created","id":"_design/indexBatchIdoc","name":"indexBatchId"}
+{"result":"created","id":"_design/indexBatchIdoc","name":"indexBatchId"}`
 
-`
 The index was subsequently verified in the CouchDB web interface, as shown below. 
 
-**Note:*
+**Note:**
 The first query on the BatchId was slow, probably because the index was being built. Subsequent searches were as fast as those that used the document ID, e.g. using  "_id" as the search term.
