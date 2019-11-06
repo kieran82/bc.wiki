@@ -76,6 +76,7 @@ After running the command, the ouput below was received in the terminal session.
 
 `> http://localhost:17055/mychannel_batchfeed/_index
 {"result":"created","id":"_design/indexBatchIdoc","name":"indexBatchId"}
+
 `
 The index was subsequently verified in the CouchDB web interface, as shown below. 
 
