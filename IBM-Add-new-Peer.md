@@ -31,8 +31,9 @@ Click on the blue `Associate Identity` box. The following screen will be display
 ![Associate Identity steps](https://github.com/kieran82/images/blob/master/console-associate-id-add.png)
 
 Accept the default action which is set to `Enroll ID`
-**Enroll ID** - org2admin
-**Enroll secret** - org2adminpw
+**Enroll ID** - admin
+**Enroll secret** - adminpw
 **Identity display name** - accept the default of `Org2 CA Admin`
 
-Click on the blue `Associate identity` button.
+Click on the blue `Associate identity` button. The following screen will appear after a short pause.
+![CA Identity Associated](https://github.com/kieran82/images/blob/master/console-ca-id-created.png)
