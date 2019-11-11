@@ -13,4 +13,11 @@ After logging in to the console, you may be presented with a screen similar to t
 
 ## Create a Certificate Authority
 
-It has always been a recommendation that each organisation should have their own certificate authority. Therefore, before adding a new peer, creating a certificate authority for that peer should be the first step. Click on the blue Add Certificate Authority button, as shown above. Use the default selection and click on the blue `Next` button at the bottom right of the screen. As this is a demonstration blockchain platform, we will follow the same  naming pattern as the one used in 
+It has always been a recommendation that each organisation should have their own certificate authority. Therefore, before adding a new peer, creating a certificate authority for that peer should be the first step. Click on the blue Add Certificate Authority button, as shown above. Use the default selection and click on the blue `Next` button at the bottom right of the screen. As this is a demonstration blockchain platform, we will follow the same  naming pattern as the one used in [build a network tutorial.](https://github.com/IBM/fabcar-blockchain-sample#4-build-a-network)
+
+**CA display name** - this will be Org2 CA
+**CA administrator enroll ID** - this will be admin
+**CA administrator enroll secret** - this will be adminpw
+
+Click on the `Next` button and then click on the `Add Certificate Authority` button to complete the task. It takes a while for the node to materialise. The node itself will not be ready unless the box on the top right corner is green. The following screen shows the node in the state where it is not functional yet.
+![Awaiting Org2 to instantiate](https://github.com/kieran82/images/blob/master/console-org2-creation.png)
