@@ -72,6 +72,30 @@ Click on Next to get to the next step. There is no need to add attributes. Click
 
 Click on Next to get to the next step. There is no need to add attributes, so click on `Register user` to complete the task. Peer2 will be added to the list of registered users.
 
+The following screen shows the current list of users.
+
+![List of Registered Users](https://github.com/kieran82/images/blob/master/console-registered-users.png)
+
 ### Create Membership Service Provider (MSP) DEfinitions
 
-Go to the Organizations tab in the left navigation pane and click to get to the `Organizations` page. Click on `Create MSP definition`. 
+Go to the Organizations tab in the left navigation pane and click to get to the `Organizations` page. Click on `Create MSP definition`. Enter details as follows:
+
+** MSP display name ** Org2 MSP
+
+** MSP ID ** org2msp
+
+** Root Certificate Authority ** Org2 CA
+
+** Enroll ID ** org2admin
+
+** Enroll secret ** org2adminpw
+
+** Identity Name ** Org2 MSP Admin
+
+Click on the blue `Generate` button. After a short delay, the following message should appear.
+![Message to export details](https://github.com/kieran82/images/blob/master/console-MSP-generate-message.png)
+
+Click on `Export`. The file Org2 MSP Admin.json will be downloaded. Store this file in [GitHub](https://github.com/kieran82/bc/tree/master/identities). The identities project is part of the main `bc` repository.
+
+
+Finally, click on the blue `Generate MSP definition` button to complete the task. After a short pause, the screen will return to the main `Organizations` screen where Org2 MSP  will be listed.
