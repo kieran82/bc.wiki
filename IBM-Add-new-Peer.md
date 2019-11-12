@@ -16,7 +16,7 @@ After logging in to the console, you may be presented with a screen similar to t
 
 * [Create a new Certificate Authority](https://github.com/kieran82/bc/wiki/Create-Org2-Certificate-Authority)
 
-* [Register User](https://github.com/kieran82/bc/wiki/Add-Org2-Admin-Identity)
+* [Add Org2 Admin Identity](https://github.com/kieran82/bc/wiki/Add-Org2-Admin-Identity)
 
 * [Register Org2 Peer](https://github.com/kieran82/bc/wiki/Add-Peer-Org2-Identity)
 
