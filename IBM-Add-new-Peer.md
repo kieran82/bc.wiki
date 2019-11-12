@@ -25,10 +25,15 @@ After logging in to the console, you may be presented with a screen similar to t
 ## Add Peer Org2
 
 Go to the Nodes screen and click on the blue `Add peer` box. The following screen will appear.
+![Add Peer Step 1](https://github.com/kieran82/images/blob/master/console-add-peer-step1.png)
 
 Accept the default and click on `Next`. The following screen will appear. 
 
-Enter `Peer Org2` as the display name. There is no need to check any of the tick boxes as the defaults are suitable for the current Verifish set up. Click on `Next` to proceed. The following screen appears.
+![Add Peer Step 2](https://github.com/kieran82/images/blob/master/console-add-peer-step2.png)
+
+Enter **Peer Org2** as the display name. There is no need to check any of the tick boxes as the defaults are suitable for the current Verifish set up. Click on `Next` to proceed. The following screen appears.
+
+![Add Peer Step 3](https://github.com/kieran82/images/blob/master/console-add-peer-step3.png)
 
 Enter the following details:
 
@@ -40,6 +45,15 @@ Enter the following details:
 
 **Organization MSP** Org2 MSP
 
-Click on `Next1` to continue. The following screen should appear.
+Click on `Next` to continue. The following screen should appear.
 
+![Add Peer Step 4](https://github.com/kieran82/images/blob/master/console-add-peer-step4.png)
+
+Select **Org2 Admin** from the drop down list. Click on `Next` to continue. A summary screen of the previously entered values is shown. 
+
+![Add Peer Step 5](https://github.com/kieran82/images/blob/master/console-add-peer-step5.png)
+
+If successful, a small message is displayed and the page returns to the main Nodes screen. Peer Org2 will not be immediately active as it takes some time to set up the docker containers running under Kubernates. When the peer is ready, the grey box on the top right of the Peer Org2 box will turn green, as is the case with all of the other entities showing on the page.
+
+click on `Add peer` to complete the task.
 
