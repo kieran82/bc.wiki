@@ -10,6 +10,6 @@ Connecting to the console does not guarantee that you have full access to the bl
 
 ## Adding a new Peer Organisation
 
-Instructions can be found 
+Instructions can be found [here](https://github.com/kieran82/bc/wiki/IBM-Add-new-Peer).
 
 
