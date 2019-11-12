@@ -43,6 +43,20 @@ Accept the default action which is set to `Enroll ID`
 Click on the blue `Associate identity` button. The following screen will appear after a short pause.
 ![CA Identity Associated](https://github.com/kieran82/images/blob/master/console-ca-id-created.png)
 
+### Adding an Admin Identity
+
+Click on the blue `Register user` button. Enter the following details:
+
+** Enroll ID ** org2admin
+
+** Enroll secret** org2adminpw
+
+** Type ** client
+
+![Org2 Admin Registration](https://github.com/kieran82/images/blob/master/console-org2admin-registration.png)
+
+Click on Next to get to the next step. 
+
 ### Adding a Peer Identity
 
 Click on the blue `Register user` button. Enter the following details:
@@ -52,6 +66,12 @@ Click on the blue `Register user` button. Enter the following details:
 
 **Type** peer
 
+Click on Next to get to the next step. There is no need to add attributes. Click on `Register user` to complete the task. after a short pause, org2admin should appear on the list of registered users.
+
 ![Peer2 Registration Step 1](https://github.com/kieran82/images/blob/master/console-peer2-registration.png)
 
 Click on Next to get to the next step. There is no need to add attributes, so click on `Register user` to complete the task. Peer2 will be added to the list of registered users.
+
+### Create Membership Service Provider (MSP) DEfinitions
+
+Go to the Organizations tab in the left navigation pane and click to get to the `Organizations` page. Click on `Create MSP definition`. 
