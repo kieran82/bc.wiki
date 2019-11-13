@@ -16,11 +16,11 @@ Many programs can be installed straight from the command line. To bring up the t
 
 
 ***
-**Note:** Prior to installing any programs, it is best to run `sudo apt-get update` to ensure that the system is up to date.
+**Note:** Prior to installing any programs, it is best to run `sudo apt-get update` to ensure that the system is up to date. Any command that uses `sudo` requires elevated privileges to allow the command to be executed, therefore it is important that you use the correct password.
 
 1. [cURL](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#curl)
-1. git
-1. Docker
+1. [git](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/_edit#git)
+1. [Docker](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/_edit#docker)
 1. nvm
 1. Node.js
 1. Visual Studio Code with IBM Blockchain Platform extension
@@ -29,6 +29,8 @@ Many programs can be installed straight from the command line. To bring up the t
 
 ***
 # cURL
+curl is at the top of the list because as you will discover, it is used as part of the installation process for other programs in the list.
+
 This program can be installed from the command line using the following command
 `sudo apt-get install curl`
 
@@ -37,5 +39,28 @@ git is the source control system used at VeriFish. The current remote repository
 
 This program can be installed from the command line using the following command
 `sudo apt-get install git`
+
 followed by
+
 `git --version` to verify that the installation was a success.
+
+# Docker
+Go to [docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/) to read more on the installation.
+
+Docker is an integral component in the running of Hyper Ledger Fabric blockchain in the local environment as well as on the IBM Blockchain Platform. Install the program using the following command. 
+
+`sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common`
+
+Run this command next.
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+followed by
+
+`sudo apt-get install docker.io`
+
+Test the docker installation by running `sudo docker run hello-world`
+
+
+
+
+
