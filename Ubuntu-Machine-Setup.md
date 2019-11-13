@@ -109,9 +109,9 @@ FileZilla can also be installed using the Ubuntu Software program. Search for Fi
 
 [Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
 
-# MySQL
+# [MySQL](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#mysql)
 
-MySQL can be installed as a normal service on Ubuntu. However, as part of the VeriFish drive to a docker oriented solution provider, the instructions to run MySQL as a docker container are described here.
+MySQL can be installed as a normal service on Ubuntu. However, as part of the VeriFish drive to a docker oriented solution provider, the instructions to run MySQL as a docker container are described here. More detailed information can be found [here](https://hub.docker.com/_/mysql)
 
 * Open a terminal session and run the following command `docker pull mysql`
 
