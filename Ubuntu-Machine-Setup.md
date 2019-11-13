@@ -23,7 +23,7 @@ Many programs can be installed straight from the command line. To bring up the t
 1. [Docker](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#docker)
 1. [nvm (Node Version Manager)](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#nvm)
 1. [Node.js](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#nodejs)
-1. Visual Studio Code with IBM Blockchain Platform extension
+1. [Visual Studio Code with IBM Blockchain Platform extension](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#visual-studio-code)
 1. FileZilla
 1. MySQL
 
