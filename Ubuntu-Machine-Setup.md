@@ -108,3 +108,16 @@ When inside the program window, use the magnifying glass icon to search for Visu
 FileZilla can also be installed using the Ubuntu Software program. Search for FileZilla and click on the option of your choice. After the program has installed, search for it using the WinKey search and open the program. The program icon will be displayed on the dock. If you want it to remain there permanently, right click it and choose `Add To Favourites`.
 
 [Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
+
+# MySQL
+
+MySQL can be installed as a normal service on Ubuntu. However, as part of the VeriFish drive to a docker oriented solution provider, the instructions to run MySQL as a docker container are described here.
+
+* Open a terminal session and run the following command `docker pull mysql`
+
+
+
+
+
+
+[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
