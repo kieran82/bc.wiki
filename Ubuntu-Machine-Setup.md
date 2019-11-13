@@ -21,7 +21,7 @@ Many programs can be installed straight from the command line. To bring up the t
 1. [cURL](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#curl)
 1. [git](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#git)
 1. [Docker](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#docker)
-1. nvm
+1. [nvm (Node Version Manager)](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#nvm)
 1. Node.js
 1. Visual Studio Code with IBM Blockchain Platform extension
 1. FileZilla
@@ -60,7 +60,10 @@ followed by
 
 Test the docker installation by running `sudo docker run hello-world`
 
+# nvm
+Run the following command to install nvm
+`curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.1/install.sh | bash`
 
-
+Test the command by running `nvm -v`
 
 
