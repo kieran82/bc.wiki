@@ -4,4 +4,30 @@ There are many sources online that will guide you on the easiest way to install 
 
 ## Software Installation List
 
-After Ubuntu has been installed, the following list of programs should be installed. The program list is geared towards a Node and Blockchain oriented development machine. Most of the programs should be installed as a matter of course as they are integral to program development on a Linux machine.
+After Ubuntu has been installed, the following list of programs should also be installed. The program list is geared towards a Node and Blockchain oriented development machine. Most of the programs should be installed as a matter of course as they are integral to any program development on a Linux machine.
+
+Many programs can be installed straight from the command line. To bring up the terminal program that comes with Ubuntu, use the following key sequence:
+`CTRL+ALT+T`
+
+### Software worthy of consideration
+
+* Terminator - This is a command line terminal program that has the capability to split into multiple windows within a single window. There are advantages to this when trying to monitor multiple command lines at once.
+* Guake - This is another multi-window terminal program that allows each window to be given a different title. This facility is very useful when running Hyperledger Fabric on a local machine using multiple docker containers. For most other situations, Terminator is probably more useful.
+
+
+***
+
+
+1. cURL
+1. git
+1. Docker
+1. nvm
+1. Node.js
+1. Visual Studio Code with IBM Blockchain Platform extension
+1. FileZilla
+1. MySQL
+
+***
+# cURL
+This program can be installed from the command line using the following command
+`sudo apt-get install curl`
