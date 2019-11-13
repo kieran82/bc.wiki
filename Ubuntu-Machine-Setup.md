@@ -19,8 +19,8 @@ Many programs can be installed straight from the command line. To bring up the t
 **Note:** Prior to installing any programs, it is best to run `sudo apt-get update` to ensure that the system is up to date. Any command that uses `sudo` requires elevated privileges to allow the command to be executed, therefore it is important that you use the correct password.
 
 1. [cURL](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#curl)
-1. [git](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/_edit#git)
-1. [Docker](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/_edit#docker)
+1. [git](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#git)
+1. [Docker](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#docker)
 1. nvm
 1. Node.js
 1. Visual Studio Code with IBM Blockchain Platform extension
