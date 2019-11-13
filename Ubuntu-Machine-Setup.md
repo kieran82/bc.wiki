@@ -66,4 +66,14 @@ Run the following command to install nvm
 
 Test the command by running `nvm -v`
 
+# Node.js
 
+Node.js can be installed by using the `nvm` command e.g.
+> nvm install v8.16.2 
+
+The version above was not used by accident. Currently, Hyperledger Fabric does not run on any other version than Node 8. Although nvm allows multiple versions of Node to exist and run on a single machine, it is probably nest to leave version 8 as the only one available if blockchain development is going to be a core development area. 
+
+There are ways of manipulating nvm by giving it a single default node version in a configuration file. This file can be found in /home/$USER/.nvm/alias/default. After the installation command used above, the contents of the file had this line.
+> v8.16.2
+
+If multiple versions of node are available and you want to ensure that the default will always be a version 8, ensure that the file has that version in it. You can then use `nvm` to use another version in a different session, safe in the knowledge that the default for the machine remains as version 8.
