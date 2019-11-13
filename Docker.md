@@ -12,11 +12,11 @@ On a Linux system, navigate to `/etc/docker` as root. There is a good chance tha
 
 `{`
 
-   `"graph": "$HOME/docker/"`
+   `"graph": "/home/jerome/docker/"`
 
 `}`
 
-where `$HOME` represents the name of the current machine user. For a server, this may point to a different mount or else some area that is available to all administrators. There is no need to create the docker folder in advance. Once the file has been saved, restart the docker daemon and the docker folder should look like this on your system - (Linux Mint).
+where `jerome` represents the current home folder for the user. For a server, this may point to a different mount or else some area that is available to all administrators. There is no need to create the docker folder in advance. Once the file has been saved, restart the docker daemon and the docker folder should look like this on your system - (Linux Mint).
 
 ![Docker at home](https://github.com/kieran82/images/blob/master/Docker_home.png)
 
