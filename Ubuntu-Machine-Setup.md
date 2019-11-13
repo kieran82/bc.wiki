@@ -25,7 +25,7 @@ Many programs can be installed straight from the command line. To bring up the t
 1. [Node.js](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup/#nodejs)
 1. [Visual Studio Code with IBM Blockchain Platform extension](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#visual-studio-code)
 1. [FileZilla](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#filezilla)
-1. MySQL
+1. [MySQL](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#mysql)
 
 ***
 # cURL
@@ -110,7 +110,7 @@ FileZilla can also be installed using the Ubuntu Software program. Search for Fi
 [Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
 
 
-# [MySQL](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#mysql)
+# MySQL
 
 MySQL can be installed as a normal service on Ubuntu. However, as part of the VeriFish drive to a docker oriented solution provider, the instructions to run MySQL as a docker container are described here. More detailed information can be found [here](https://hub.docker.com/_/mysql)
 
