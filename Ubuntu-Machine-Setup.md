@@ -89,3 +89,9 @@ Use the WinKey to bring up the search box for software, as shown next.
 When inside the program window, use the magnifying glass icon to search for Visual Studio Code and proceed to install it from there.
 
 [Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
+
+# FileZilla
+
+FileZilla can also be installed using the Ubuntu Software program. Search for FileZilla and click on the option of your choice. After the program has installed, search for it using the WinKey search and open the program. The program icon will be displayed on the dock. If you want it to remain there permanently, right click it and choose `Add To Favourites`.
+
+[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
