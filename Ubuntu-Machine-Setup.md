@@ -65,7 +65,7 @@ Test the docker installation by running `sudo docker run hello-world`
 
 ## Additional docker Tasks
 
-Read this [page](https://github.com/kieran82/bc/wiki/Docker) if you would like to have more control over where docker images will run.
+Read this [page](https://github.com/kieran82/bc/wiki/Docker) if you would like to have more control over where docker images are stored.
 
 [Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
 
