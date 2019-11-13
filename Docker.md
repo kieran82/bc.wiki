@@ -12,7 +12,7 @@ On a Linux system, navigate to `/etc/docker` as root. There is a good chance tha
 
 `{`
 
-   `"graph": "/home/$HOME/docker/"`
+   `"graph": "$HOME/docker/"`
 
 `}`
 
