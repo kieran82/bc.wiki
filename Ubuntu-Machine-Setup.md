@@ -36,6 +36,8 @@ This program can be installed from the command line using the following command
 
 # git
 git is the source control system used at VeriFish. The current remote repository is hosted on GitHub. Contact a GitHub administrator to either obtain a user account or to be invited to repositories if a GitHub account already exists.
+[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
+
 
 This program can be installed from the command line using the following command
 `sudo apt-get install git`
@@ -59,6 +61,8 @@ followed by
 `sudo apt-get install docker.io`
 
 Test the docker installation by running `sudo docker run hello-world`
+[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
+
 
 # nvm
 Run the following command to install nvm
