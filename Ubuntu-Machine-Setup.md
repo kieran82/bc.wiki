@@ -16,9 +16,9 @@ Many programs can be installed straight from the command line. To bring up the t
 
 
 ***
+**Note:** Prior to installing any programs, it is best to run `sudo apt-get update` to ensure that the system is up to date.
 
-
-1. cURL
+1. [cURL](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#curl)
 1. git
 1. Docker
 1. nvm
@@ -31,3 +31,11 @@ Many programs can be installed straight from the command line. To bring up the t
 # cURL
 This program can be installed from the command line using the following command
 `sudo apt-get install curl`
+
+# git
+git is the source control system used at VeriFish. The current remote repository is hosted on GitHub. Contact a GitHub administrator to either obtain a user account or to be invited to repositories if a GitHub account already exists.
+
+This program can be installed from the command line using the following command
+`sudo apt-get install git`
+followed by
+`git --version` to verify that the installation was a success.
