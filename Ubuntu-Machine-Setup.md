@@ -87,3 +87,5 @@ Use the WinKey to bring up the search box for software, as shown next.
 ![Ubuntu Software Search](https://github.com/kieran82/images/blob/master/ubuntu-software.png)
 
 When inside the program window, use the magnifying glass icon to search for Visual Studio Code and proceed to install it from there.
+
+[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
