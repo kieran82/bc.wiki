@@ -78,11 +78,15 @@ There are ways of manipulating nvm by giving it a single default node version in
 
 If multiple versions of node are available and you want to ensure that the default will always be a version 8, ensure that the file has that version in it. You can then use `nvm` to use another version in a different session, safe in the knowledge that the default for the machine remains as version 8.
 
+[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
+
 # Visual Studio Code
 
 This program can be installed without the use of the command line. The GUI method uses the Ubuntu Software program which can be found by searching for software or using the icon if present in the Ubuntu 'dock' or taskbar.
 
 Use the WinKey to bring up the search box for software, as shown next.
+
+[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
 
 ![Ubuntu Software Search](https://github.com/kieran82/images/blob/master/ubuntu-software.png)
 
