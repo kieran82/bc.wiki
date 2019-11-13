@@ -63,11 +63,12 @@ followed by
 
 Test the docker installation by running `sudo docker run hello-world`
 
-[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
-
 ## Additional docker Tasks
 
 Read this [page](https://github.com/kieran82/bc/wiki/Docker) if you would like to have more control over where docker images will run.
+
+[Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
+
 # nvm
 Run the following command to install nvm
 `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.1/install.sh | bash`
