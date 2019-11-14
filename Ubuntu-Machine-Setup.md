@@ -88,8 +88,7 @@ There are ways of manipulating nvm by giving it a single default node version in
 If multiple versions of node are available and you want to ensure that the default will always be a version 8, ensure that the file has that version in it. You can then use `nvm` to use another version in a different session, safe in the knowledge that the default for the machine remains as version 8.
 
 **Note:**
-* The node_modules folder is not saved to GitHub, so once the source code has been download, the folder will have to be recreated. An `npm rebuild` may be all that is required, but on a brand new Ubuntu build, some other commands may need to be run first.
-'sudo apt install build-essential'
+* The node_modules folder is not saved to GitHub, so once the source code has been download, the folder will have to be recreated. An `npm rebuild` may be all that is required, but on a brand new Ubuntu build, some other commands may need to be run first. If errors appear, try running this command `sudo apt install build-essential` and then running the `npm install <package name>` again.
 
 [Home -->](https://github.com/kieran82/bc/wiki/Ubuntu-Machine-Setup#software-installation-list)
 
