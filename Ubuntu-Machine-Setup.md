@@ -67,6 +67,9 @@ Test the docker installation by running `sudo docker run hello-world`
 This software is required by the Visual Studio Code IBM Blockchain Platform extension. Run the following command
 `sudo curl -L "https://github.com/docker/compose/releases/download/1.14.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 
+Finally, run the following command to make docker-compose executable.
+`sudo chmod +x /usr/local/bin/docker-compose`
+
 ## Additional docker Tasks
 
 Read this [page](https://github.com/kieran82/bc/wiki/Docker) if you would like to have more control over where docker images are stored.
