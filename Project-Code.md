@@ -1,4 +1,7 @@
 # Examining Project Code
+
+**Note:** These code snippets are out of date, so refer to the example projects in the `bc` repository to see the latest usage.
+
 The project code works at a very simple level in that it makes use of the fabric libraries and APIs to modify and connect with a blockchain instance. The chaincode has very little logic in it other than the ability to perform CRUD operations.
 
 There are other code files around that have been inherited from IBM tutorials. These are explained here.
