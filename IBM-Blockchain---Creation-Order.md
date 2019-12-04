@@ -5,7 +5,6 @@ The following instructions provide details on the steps necessary to create a wo
 ![IBM Resource List](https://github.com/kieran82/images/blob/master/IBM-Resource-list.png)
 
 * Certificate Authority Verifish CA admin adminpw accept defaults
-* 
 
 ## Add Certificate Authority
 
@@ -28,3 +27,12 @@ Enter the `Admin Certificate` details
 * Then click on `Create MSP Definition`
 
 ## Create a Peer
+
+Go to the Nodes page by clicking on the box of four blocks at the top of the left panel. Click on the `Add peer` box in the Nodes page. Accept the default selection in step 1 and move on to the next step.
+
+* Enter `Verifish Peer` as the display name and click next.
+* Use `Verifish CA` as the certificate authority.
+* Enroll ID _vfpeer_ with a password of _vfpeerpw_ and use `Verifish MSP` as the Organisation MSP. Click Next.
+* Use `Verifish MSP Admin` in Associate Identity. Click Next. Then click `Add peer` to finish the task.
+
+
