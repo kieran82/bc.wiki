@@ -99,3 +99,7 @@ Click on `Create channel` to finish the task.
 * Click Next
 * Select Verifish Peer which will be the only default available.
 * click `Join channel` to finish the task.
+
+# Create an Application Admin
+
+An application administrator will have to be created. This administrator will be used to create local users with permission to access the remote blockchain instance. The IBM tutorials have always used the `app-admin` and `app-adminpw` credentials. Go to the Verifish CA block in the Nodes Certificate Authorities section and click to go into the details section. Click on `Register user` and use _app-admin_ and _app-adminpw_ as the credentials. Click on Next. Click on `Add attribute` and add `hf.Registrar.Roles` as an attribute. Use an asterisk(*) as the attribute value. Then click Register user to complete the task.
