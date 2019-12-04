@@ -76,6 +76,26 @@ Go to the Nodes page and click on `Add orderer` under the Orderers heading.
 
 If the orderer node is ready (green box), click on it. Click on `Add organization` under Consortium members. Select `Verifish MSP' from the dropdown list. Then click on `Add organization`.
 
+## Create a Channel
 
+Select `Channels` from the left menu tab. 
 
+* Click on the `Create channel` box. 
+* Name the channel `vfchannel`
+* Accept Orderer as the Ordering Service
+* Select Verifish MSP and click on `Add`
+* Add a tick to the Operator checkbox.
+* The update policy will be 1 out of 1
+* The `Creator organization` will be Verifish MSP
+* The identity will be Verifish MSP Admin
 
+Click on `Create channel` to finish the task.
+
+## Join a Channel
+
+* Click on the `Join channel` box.
+* Click Next to accept the default.
+* Enter `vfchannel` into the Channel text box.
+* Click Next
+* Select Verifish Peer which will be the only default available.
+* click `Join channel` to finish the task.
