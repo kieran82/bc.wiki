@@ -2,6 +2,8 @@
 
 The following instructions provide details on the steps necessary to create a working blockchain instance on the IBM Blockchain Platform. It is assumed at this stage that the main infrastructure elements are in place i.e. Kubernates with a single cluster and one instance of a Blockchain Platform Service. A typical example, as seen in the IBM cloud account, is shown below.
 
+**Note:** _The names used in this example can all be changed to something more meaningful. Just remember to save the security credentials for future reference._
+
 ![IBM Resource List](https://github.com/kieran82/images/blob/master/IBM-Resource-list.png)
 
 * Certificate Authority Verifish CA admin adminpw accept defaults
