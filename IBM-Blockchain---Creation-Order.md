@@ -46,9 +46,9 @@ Go to the Certificate Authorities section under Nodes and click `Add Certificate
 After the node has been created (green box), click on the Order CA box to register users. However, the first task will be to associate an identity with the node. Click on the `Associate identity` button, Enter _admin_ and _adminpw_ as the credentials. Accept `Orderer CA Admin` as the display name, then click on `Associate identity`. 
 
 Click on `Register user` and add the following
-* Enroll ID _orderadmin_ _orderadminpw_, accept the defaults and then register the user.
+* Enroll ID _ordereradmin_ _ordereradminpw_, accept the defaults and then register the user.
 Next create a peer user
-* Enroll ID _orderpeer_ _orderpeerpw_. Change the Type to peer and then register the user. 
+* Enroll ID _ordererpeer_ _ordererpeerpw_. Change the Type to peer and then register the user. 
 
 ## Add Membership Service Provider for the Orderer
 
