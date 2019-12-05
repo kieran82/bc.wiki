@@ -53,9 +53,11 @@ Next create a peer user
 ## Add Membership Service Provider for the Orderer
 
 Go to the Organisations tab on the left panel and click to enter. 
-* Enter MSP Display name `Order MSP` and `orderermsp`, as the MSP ID..
+* Enter MSP Display name `Orderer MSP` and `orderermsp`, as the MSP ID.
+
 Expand the `Root Certificate Authority details`
 * Use `Order CA` as the Root Certificate Authority. 
+
 Enter the `Admin Certificate` details
 * Enroll ID _orderadmin_ _orderadminpw_, accept the defaults and then register the user.
 * Use `Orderer MSP Admin` in the identity name field, then click on `Generate`
