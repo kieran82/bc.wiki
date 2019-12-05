@@ -17,7 +17,7 @@ Next create a peer user
 
 ## Add Membership Service Provider (MSP)
 Go to the Organisations tab on the left panel and click to enter. 
-* Enter MSP Display name `Verifish MSP` and `vfmsp`, as the MSP ID..
+* Enter MSP Display name `Verifish MSP` and `vfmsp`, as the MSP ID.
 Expand the `Root Certificate Authority details`
 * Use `Verifish CA` as the Root Certificate Authority. 
 Enter the `Admin Certificate` details
