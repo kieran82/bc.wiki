@@ -33,7 +33,7 @@ Click on the Add attribute button and the following screen will be displayed.
 
 ![Register user step 2](https://github.com/kieran82/images/blob/master/IBM_register_user_step_2.png)
 
-Add the attribute hf.Register.Roles = * and click on Register user on the bottom of the screen.
+Add the attribute hf.Registrar.Roles = * and click on Register user on the bottom of the screen.
 
 Having this user in place will allow the enrollAdmin.js program to download the security credentials for this user and will place them in the wallet folder. Once the admin user is present, the user User1@org1.example.com can now be created by running the registerUser.js program. This user will also be added to the wallet folder.
 
