@@ -1,6 +1,6 @@
 # Create a New Certificate Authority
 
-It has always been a recommendation that each organisation should have their own certificate authority. Therefore, before adding a new peer, creating a certificate authority for that peer should be the first step. Click on the blue Add Certificate Authority button, as shown above. Use the default selection and click on the blue `Next` button at the bottom right of the screen. As this is a demonstration blockchain platform, we will follow the same  naming pattern as the one used in [build a network tutorial.](https://github.com/IBM/fabcar-blockchain-sample#4-build-a-network)
+It has always been a recommendation that each organisation should have their own certificate authority. Therefore, before adding a new peer, creating a certificate authority for that peer should be the first step. Click on the blue Add Certificate Authority button, as shown below. Use the default selection and click on the blue `Next` button at the bottom right of the screen. As this is a demonstration blockchain platform, we will follow the same  naming pattern as the one used in [build a network tutorial.](https://github.com/IBM/fabcar-blockchain-sample#4-build-a-network)
 
 **CA display name** - this will be Org2 CA
 
