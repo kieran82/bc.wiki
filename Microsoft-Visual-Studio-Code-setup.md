@@ -2,7 +2,7 @@
 Visual Studio code may be downloaded using _sudo apt-get code_ in Ubuntu based installations, such as Ubuntu or Linux Mint. Verifish are currently using Ubuntu version 16.
 
 ### Note:
-There are currently some issues with the latest VS Code (1.37) and the IBM extension version (1.0.6+). Therefore, until newer versions can be verified, it is best to use VS Code 1.36 and IBM Extension version 1.0.5.
+There are currently some issues with VS Code (1.37) and the IBM extension version (1.0.6+). Therefore, until newer versions can be verified, it is best to use VS Code 1.36 and IBM Extension version 1.0.5.
 **VS Code 1.41 and IBM Extension v.1.0.18 currently work fine on Ubuntu 18.**
 
 ## IBM Blockchain Platform prerequisites
