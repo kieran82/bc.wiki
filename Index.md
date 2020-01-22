@@ -14,4 +14,12 @@
 
 ***
 
+[IBM Blockchain Platform](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Platform#ibm-platform-profile-for-stock-contract)
+
+[IBM Platform Log Files](https://github.com/kieran82/bc/wiki/IBM-Blockchain-Console-Log-Files)
+
+***
+
+
+
 
