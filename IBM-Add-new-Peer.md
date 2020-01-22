@@ -2,7 +2,7 @@
 
 Use the following instructions to create a new Peer on the IBM Blockchain Platform.
 
-First log into the IBM Console which is currently located at [IBM console](https://293c1c9864a04395ba4fab9bd24d3605-optools.euc02.blockchain.cloud.ibm.com/nodes)
+First log into the IBM Console which is currently located at [...awaiting link to a working console]
 If you do not have an existing session on the go, you will be taken to the main login screen.
 
 ## IBM Console
