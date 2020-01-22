@@ -3,6 +3,7 @@ Visual Studio code may be downloaded using _sudo apt-get code_ in Ubuntu based i
 
 ### Note:
 There are currently some issues with the latest VS Code (1.37) and the IBM extension version (1.6+). Therefore, until newer versions can be verified, it is best to use VS Code 1.36 and IBM Extension version 1.5.
+**VS Code 1.41 and IBM Extension v.1.0.18 currently work fine on Ubuntu 18.**
 
 ## IBM Blockchain Platform prerequisites
 
