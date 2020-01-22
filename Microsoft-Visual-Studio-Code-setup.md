@@ -2,7 +2,7 @@
 Visual Studio code may be downloaded using _sudo apt-get code_ in Ubuntu based installations, such as Ubuntu or Linux Mint. Verifish are currently using Ubuntu version 16.
 
 ### Note:
-There are currently some issues with the latest VS Code (1.37) and the IBM extension version (1.6+). Therefore, until newer versions can be verified, it is best to use VS Code 1.36 and IBM Extension version 1.5.
+There are currently some issues with the latest VS Code (1.37) and the IBM extension version (1.0.6+). Therefore, until newer versions can be verified, it is best to use VS Code 1.36 and IBM Extension version 1.0.5.
 **VS Code 1.41 and IBM Extension v.1.0.18 currently work fine on Ubuntu 18.**
 
 ## IBM Blockchain Platform prerequisites
@@ -25,11 +25,11 @@ It may be best to also install Node Version Manager if newer versions are also r
 * go version
 * java -version
 
-The 1.36 version of VS Code can be downloaded from [VS Code 1.36](https://code.visualstudio.com/updates/v1_36).
+The latest version is 1.41 version of VS Code can be downloaded from [VS Code 1.41](https://code.visualstudio.com/updates/v1_41).
 
 ## IBM VS Code Extension
 
-Within VS Code, go to the Extensions tab and search for IBM. It is more than likely that the VS Code extension will appear at the top of the list. There is no choice but to install the latest version. Once that is done, it may be worth trying to see will it work. Version 1.6 failed when trying to establish itself as a blockchain enabled add-on.
+Within VS Code, go to the Extensions tab and search for IBM. It is more than likely that the VS Code extension will appear at the top of the list. There is no choice but to install the latest version. Once that is done, it may be worth trying to see will it work. Version 1.0.6 failed when trying to establish itself as a blockchain enabled add-on.
 
 After the extension has loaded, a box representing a 2d block should appear on the left panel in the VS Code window. Click on the box to instantiate the blockchain extension.
 
