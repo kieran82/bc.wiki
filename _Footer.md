@@ -1,1 +1,1 @@
-Blah
+The bc project has evolved as knowledge has been gained. Examine the revision history to see how the code has evolved.
