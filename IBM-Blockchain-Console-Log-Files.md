@@ -1,6 +1,6 @@
 # Accessing IBM Log Files
 
-A more detailed explanation can be found [here](https://marineapps.sharepoint.com/:b:/s/Verifish/EfkNWx2kXTVMkxXSQQadtogBad1_m0Ibr-185HMbhGYGeA?e=JKeMq6). The document at the end of the link describes how to ensure that the fundamental elements of the Blockchain Platform are working correctly. This wiki page is similar in substance and is replicated on the wiki for convenience and to be accessible from other wiki pages.
+A more detailed explanation can be found [here](https://verifact.sharepoint.com/:b:/s/Verifish/ETI5MebbludEvAE0KQxa0KcBJ71EzmryNHS8dZWFzVAslg?e=FpdEV5). The document at the end of the link describes how to ensure that the fundamental elements of the Blockchain Platform are working correctly. This wiki page is similar in substance and is replicated on the wiki for convenience and to be accessible from other wiki pages.
 
 ## Examine Console Settings
 
