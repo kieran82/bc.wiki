@@ -63,6 +63,9 @@ followed by
 
 Test the docker installation by running `sudo docker run hello-world`
 
+### Note:
+Docker needs to be run without the sudo command when running and installing the IBM Visual Studio Code extension. Look at this [URL](https://askubuntu.com/questions/477551/how-can-i-use-docker-without-sudo#:~:text=If%20you%20don't%20want,writable%20by%20the%20docker%20group.&text=Either%20do%20a%20newgrp%20docker,activate%20the%20changes%20to%20groups.) to get more information on how to do this.
+
 ### Docker Compose
 This software is required by the Visual Studio Code IBM Blockchain Platform extension. Run the following command
 `sudo curl -L "https://github.com/docker/compose/releases/download/1.14.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
