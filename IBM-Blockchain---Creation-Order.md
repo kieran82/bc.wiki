@@ -17,6 +17,9 @@ Click on `Register user` and add the following
 Next create a peer user
 * Enroll ID _vfpeer_ _vfpeerpw_. Change the Type to peer and then register the user. 
 
+## Note: Newer version of the console has extra steps.
+1. Create another entry for the soon to be created MSP - call it what you want but best to have MSP in the title, as you will need it later. Enter a password and the select the `admin` type from the Type dropdown. This will be required for when you create an MSP.
+
 ## Add Membership Service Provider (MSP)
 Go to the Organisations tab on the left panel and click to enter. 
 * Enter MSP Display name `Verifish MSP` and `vfmsp`, as the MSP ID.
